@@ -1,22 +1,17 @@
-ICC
-# 1 8/15–8/19
-## 1-1
-## 1-2
-# 2 8/22–8/26
-# 3 8/29–9/2
-# 4 9/5–9/9
-# 5 9/12–9/16
-# 6 9/19–9/23
-# 7 9/26–9/30
-# 8 10/3–10/7
-# 9 10/10–10/14
-# 10 10/17–10/21
-# 11 10/24–10/28
-# 12 10/31–11/4
-# 13 11/7–11/11
-# 14 11/14–11/18
-# 15 11/21–11/25
-# 16 11/28–12/2
-# 17 12/5–12/9
-# 18 12/12–12/16
-# 19 12/19–12/23
+11 Mar 16
+	B Week
+	11-1
+		Agenda
+			Discuss Current Event and come up with a plan of action
+			Read All Men are Brothers
+		Assignments
+			Highlight 2-3 quotes from Gandhi’s, “All Men are Brothers” and be ready to talk about them
+	11-2
+		Agenda
+			Announcement: Test on Hinduism moved to Week 12-2
+			Work on Religious Acceptance Project
+			Watch Gandhi movie clips
+			Create note sheet
+		Assignments
+			Create a note sheet on Hinduism for test on Class 12-2. Use the study guide.
+				https://docs.google.com/document/d/13kKiXl-et0OiyTSZ4JM_2kqw8BfpSieG9saAJAcIDNM/edit
