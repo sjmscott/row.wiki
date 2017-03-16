@@ -20,3 +20,5 @@ Highlight 2-3 quotes from Gandhi’s, “All Men are Brothers” and be ready to
 ### Assignments
 Create a note sheet on Hinduism for test on Class 12-2. [Use the study guide](https://docs.google.com/document/d/13kKiXl-et0OiyTSZ4JM_2kqw8BfpSieG9saAJAcIDNM/edit?usp=sharing)
 
+[Hinduism](https://github.com/sjmscott/row/projects/1#card-2110168)
+
