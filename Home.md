@@ -3,10 +3,14 @@
 ### Agenda
 * Discuss Current Event and come up with a plan of action
 * Read All Men are Brothers
+
 ### Assignments
 Highlight 2-3 quotes from Gandhi’s, “All Men are Brothers” and be ready to talk about them
 
+- - -
+
 ## Day 2
+
 ### Agenda
 * Announcement: Test on Hinduism moved to Week 12-2
 * Work on Religious Acceptance Project
